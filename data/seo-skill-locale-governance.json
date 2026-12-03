@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-02T10:55:02.648Z",
+  "generatedAt": "2026-12-03T15:09:38.423Z",
   "summary": {
-    "totalSkills": 8096,
-    "totalLocaleVariants": 80960,
-    "metadataEligibleVariants": 11208,
-    "eligibleVariants": 11208,
+    "totalSkills": 8097,
+    "totalLocaleVariants": 80970,
+    "metadataEligibleVariants": 11209,
+    "eligibleVariants": 11209,
     "suppressedMetadataVariants": 0,
     "skillsWithSuppressedMetadata": 0,
     "canonicalLocaleCounts": {
-      "en": 8096
+      "en": 8097
     },
     "detectedBodyLocaleCounts": {
       "zh": 305,
@@ -18,11 +18,11 @@
       "fr": 19,
       "pt": 31,
       "de": 13,
-      "ja": 164,
+      "ja": 165,
       "ru": 47
     },
     "eligibleLocaleCounts": {
-      "en": 8096,
+      "en": 8097,
       "zh": 348,
       "ja": 348,
       "ko": 348,
@@ -1750,7 +1750,7 @@
       "owner": "aAAaqwq",
       "repo": "AGI-Super-Team",
       "routePath": "AGI-Super-Team/github-automation",
-      "updatedAt": "2026-12-02T10:48:01.255Z",
+      "updatedAt": "2026-12-03T15:02:29.547Z",
       "metadataEligibleLocales": [
         "en"
       ],
@@ -3855,7 +3855,7 @@
       "owner": "addozhang",
       "repo": "openclaw-forge",
       "routePath": "openclaw-forge/research-prep",
-      "updatedAt": "2026-12-02T10:48:01.257Z",
+      "updatedAt": "2026-12-03T15:02:29.548Z",
       "metadataEligibleLocales": [
         "en"
       ],
@@ -32155,7 +32155,7 @@
       "owner": "bug-ops",
       "repo": "zeph",
       "routePath": "zeph/github",
-      "updatedAt": "2026-12-02T10:48:01.255Z",
+      "updatedAt": "2026-12-03T15:02:29.546Z",
       "metadataEligibleLocales": [
         "en",
         "zh",
@@ -32845,7 +32845,7 @@
       "owner": "cablate",
       "repo": "Agentic-MCP-Skill",
       "routePath": "Agentic-MCP-Skill/agentic-mcp",
-      "updatedAt": "2026-12-02T10:48:01.247Z",
+      "updatedAt": "2026-12-03T15:02:29.537Z",
       "metadataEligibleLocales": [
         "en"
       ],
@@ -52354,6 +52354,28 @@
       "suppressedMetadataLocales": []
     },
     {
+      "id": "drillan/note-mcp/tdd-workflow",
+      "owner": "drillan",
+      "repo": "note-mcp",
+      "routePath": "note-mcp/tdd-workflow",
+      "updatedAt": "2026-02-01T12:43:21Z",
+      "metadataEligibleLocales": [
+        "en"
+      ],
+      "bodyEligibleLocales": [
+        "ja"
+      ],
+      "eligibleLocales": [
+        "en"
+      ],
+      "publishedLocales": [
+        "en"
+      ],
+      "canonicalLocale": "en",
+      "detectedBodyLocale": "ja",
+      "suppressedMetadataLocales": []
+    },
+    {
       "id": "Driving-Teacher/driving-teacher-ai-native/day3-openclaw",
       "owner": "Driving-Teacher",
       "repo": "driving-teacher-ai-native",
@@ -54004,7 +54026,7 @@
       "owner": "eannnnnn",
       "repo": "taptik-labs",
       "routePath": "taptik-labs/gh",
-      "updatedAt": "2026-12-02T10:48:01.264Z",
+      "updatedAt": "2026-12-03T15:02:29.556Z",
       "metadataEligibleLocales": [
         "en",
         "zh",
@@ -75622,7 +75644,7 @@
       "owner": "hongyangAndroid",
       "repo": "blog_ai",
       "routePath": "blog_ai/github-repo-search",
-      "updatedAt": "2026-12-02T10:48:01.261Z",
+      "updatedAt": "2026-12-03T15:02:29.552Z",
       "metadataEligibleLocales": [
         "en"
       ],
@@ -76067,7 +76089,7 @@
       "owner": "hoyvoh",
       "repo": "claude-workspace-prototype",
       "routePath": "claude-workspace-prototype/git-operations",
-      "updatedAt": "2026-12-02T10:48:01.256Z",
+      "updatedAt": "2026-12-03T15:02:29.547Z",
       "metadataEligibleLocales": [
         "en"
       ],
@@ -83656,7 +83678,7 @@
       "owner": "jarosser06",
       "repo": "drift",
       "routePath": "drift/github-operations",
-      "updatedAt": "2026-12-02T10:48:01.253Z",
+      "updatedAt": "2026-12-03T15:02:29.544Z",
       "metadataEligibleLocales": [
         "en"
       ],
@@ -87345,7 +87367,7 @@
       "owner": "jkitchin",
       "repo": "litdb",
       "routePath": "litdb/litdb",
-      "updatedAt": "2026-12-02T10:48:01.231Z",
+      "updatedAt": "2026-12-03T15:02:29.519Z",
       "metadataEligibleLocales": [
         "en"
       ],
@@ -104654,7 +104676,7 @@
       "owner": "majiayu000",
       "repo": "claude-arsenal",
       "routePath": "claude-arsenal/github-trending",
-      "updatedAt": "2026-12-02T10:48:01.257Z",
+      "updatedAt": "2026-12-03T15:02:29.548Z",
       "metadataEligibleLocales": [
         "en"
       ],
@@ -122935,7 +122957,7 @@
       "owner": "norsizu",
       "repo": "comfyui-zimage-skill",
       "routePath": "comfyui-zimage-skill/comfyui-zimage",
-      "updatedAt": "2026-12-02T10:48:01.247Z",
+      "updatedAt": "2026-12-03T15:02:29.537Z",
       "metadataEligibleLocales": [
         "en"
       ],
@@ -127590,7 +127612,7 @@
       "owner": "openwork-hackathon",
       "repo": "team-sentinel",
       "routePath": "team-sentinel/clawathon",
-      "updatedAt": "2026-12-02T10:48:01.232Z",
+      "updatedAt": "2026-12-03T15:02:29.521Z",
       "metadataEligibleLocales": [
         "en",
         "zh",
@@ -131265,7 +131287,7 @@
       "owner": "pem725",
       "repo": "be-critical",
       "routePath": "be-critical/be-critical",
-      "updatedAt": "2026-12-02T10:48:01.241Z",
+      "updatedAt": "2026-12-03T15:02:29.530Z",
       "metadataEligibleLocales": [
         "en"
       ],
@@ -142146,7 +142168,7 @@
       "owner": "rishavmukherji",
       "repo": "farcaster-agent",
       "routePath": "farcaster-agent/farcaster-agent",
-      "updatedAt": "2026-12-02T10:48:01.247Z",
+      "updatedAt": "2026-12-03T15:02:29.538Z",
       "metadataEligibleLocales": [
         "en"
       ],
@@ -182413,7 +182435,7 @@
       "owner": "yangliu2060",
       "repo": "clawdchat-analysis",
       "routePath": "clawdchat-analysis/clawdchat",
-      "updatedAt": "2026-12-02T10:48:01.245Z",
+      "updatedAt": "2026-12-03T15:02:29.535Z",
       "metadataEligibleLocales": [
         "en"
       ],
@@ -183401,7 +183423,7 @@
       "owner": "yldgio",
       "repo": "codereview-skills",
       "routePath": "codereview-skills/gh-cli",
-      "updatedAt": "2026-11-30T08:11:52.620Z",
+      "updatedAt": "2026-12-03T15:02:29.553Z",
       "metadataEligibleLocales": [
         "en"
       ],
